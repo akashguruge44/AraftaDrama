@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ARAFTA | Official Website</title>
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-overlay"></div>
+
+  <nav class="navbar">
+    <h2 class="logo">ARAFTA</h2>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="story.html">Story</a></li>
+      <li><a href="charactor.html">Characters</a></li>
+      <li><a href="episode.html">Episodes</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero-content">
+    <h1>ARAFTA</h1>
+    <p>Between Love & Revenge</p>
+    <button onclick="goStory()">EXPLORE STORY</button>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about">
+  <div class="about-box">
+    <h2>A Tale of Fire & Fate</h2>
+    <p>
+      Set in the heart of Turkey, <strong>Arafta</strong> is a gripping drama
+      where love is born from vengeance.
+      Ateş returns to destroy the past, but fate binds him to Mercan,
+      changing everything.
+    </p>
+  </div>
+</section>
+
+<!-- QUICK LINKS -->
+<section class="quick-links">
+
+  <div class="link-card" onclick="goCharacters()">
+    <h3>Characters</h3>
+    <span>Ateş & Mercan</span>
+  </div>
+
+  <div class="link-card" onclick="goEpisodes()">
+    <h3>Episodes</h3>
+    <span>Watch the story unfold</span>
+  </div>
+
+  <div class="link-card" onclick="goGallery()">
+    <h3>Gallery</h3>
+    <span>Moments & Memories</span>
+  </div>
+
+</section>
+
+<footer class="footer">
+  <p>© 2026 Arafta Drama Series</p>
+</footer>
+
+<script>
+function goStory() {
+  window.location.href = "story.html";
+}
+function goCharacters() {
+  window.location.href = "charactor.html";
+}
+function goEpisodes() {
+  window.location.href = "episode.html";
+}
+function goGallery() {
+  window.location.href = "gallery.html";
+}
+</script>
+
+</body>
+</html>
